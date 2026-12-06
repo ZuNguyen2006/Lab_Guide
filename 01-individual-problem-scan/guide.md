@@ -129,6 +129,11 @@ Nếu vẫn bí ý tưởng, đọc nhanh các gợi ý dưới đây rồi quay
 
 Gợi ý cho `Dấu hiệu thật`: mất bao lâu, xảy ra mấy lần/tuần, bao nhiêu người gặp, có log/ticket/review/comment không, nếu không sửa thì hậu quả là gì.
 
+Quy tắc bổ sung khi rà soát bảng scan:
+
+- **Tách problem đơn:** Nếu một dòng đang gộp nhiều pain độc lập có trigger, bottleneck, outcome hoặc metric riêng (ví dụ: *tìm được tài liệu* và *xác minh tài liệu phù hợp*; *tìm/hiểu câu trả lời* và *xác minh câu trả lời khớp bài giảng*), hãy tách thành các problem riêng. Không tách từng bước thao tác trong cùng một workflow thành nhiều problem nếu chúng thuộc cùng một pain.
+- **Kiểm chứng phạm vi ngoài trường:** Có thể bổ sung cột `Phạm vi ngoài trường & bằng chứng/cách xác minh` để phân biệt rõ vấn đề mới có bằng chứng ở *bản thân*, ở *lớp/trường của mình*, hay đã có bằng chứng ở *sinh viên trường khác*. Không kết luận vấn đề phổ biến ở nhiều trường nếu chưa có dữ liệu; khi chưa có bằng chứng, ghi rõ trạng thái chưa xác minh và cách kiểm chứng tiếp theo.
+
 ## Nếu dùng AI ở phase này
 
 Tự scan trước rồi mới hỏi AI.
@@ -172,6 +177,7 @@ Tiêu chí chọn:
 - Impact có thể đo hoặc ước lượng.
 - Có thể so sánh No AI / Rule / Workflow / Agent.
 - Không quá rộng cho một buổi lab.
+- Mỗi Problem Card tương ứng một problem đơn từ Phase 1; phân biệt rõ phạm vi bằng chứng (*bản thân*, *lớp/trường*, *ngoài trường*) và giữ nguyên `[CẦN XÁC MINH]` cho dữ kiện chưa đo.
 
 | Rank | Problem | Vì sao chọn | Điều còn chưa chắc |
 |---|---|---|---|
